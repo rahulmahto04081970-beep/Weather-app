@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding:0;
+    font-family:sans-serif;
+    box-sizing: border-box;
+}
+body{
+    background-color:#222;
+}
+.wrapper{
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    flex-direction:column
+    
+    
+    
+}
+.card{
+    width: 400px;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #00feba, #5b5485 )
+    
+}
+.search{
+    display: flex;
+    justify-content: space-between;
+}
+.card input{
+    border: 0;
+    outline: 0;
+    background: #ebfffc;
+    color: #555;
+    padding: 0px 25px;
+    height: 50px;
+    width: 250px;
+    border-radius: 30px;
+    margin-left: 30px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    transition: all 0.3s ease;
+}
+.card input:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.4);
+}
+.card button{
+    border: 0;
+    outline: 0;
+    background: #ebfffc;
+    border-radius: 50%;
+    width: 53px;
+    height: 53px;
+    margin-right: 30px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    transition: all 0.3s ease;
+
+}
+.card button:hover{
+    cursor: pointer;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.4);
+}
+.card button img{
+    width: 16px;
+   
+}
+.weather{
+    text-align: center;
+    color:  #ebfffc;
+    display: none;
+}
+.weather-icon{
+    width:170px;
+}
+.weather h1{
+    font-size: 80px;
+    font-weight: 500;
+}
+.weather h2{
+    font-size: 45px;
+    font-weight: 400;
+}
+.details{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+    margin-top: 50px;
+}
+.col{
+    display: flex;
+    align-items: center;
+    text-align: left;
+    margin-bottom: 30px;
+}
+.col img{
+    width: 40px;
+    margin-right:10px ;
+}
+.error{
+    font-size: 20px;
+    font-weight: 5px;
+    display: none;
+    text-align: center;
+    color:  #ebfffc;
+    padding-bottom: 10px;
+
+}
